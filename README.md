@@ -89,12 +89,3 @@ Tokenizer: Qwen 3 (151,936 tokens) with patched chat template allowing system me
 ## License
 
 CC BY 4.0 (paper) / Apache 2.0 (code)
-
-## arXiv Endorsement
-
-If you're an arXiv endorser for **cs.AI** and want to help get this paper on arXiv, please visit:
-
-https://arxiv.org/auth/endorse?x=LWRZUZ
-
-Or enter endorsement code **LWRZUZ** at https://arxiv.org/auth/endorse.php
-
